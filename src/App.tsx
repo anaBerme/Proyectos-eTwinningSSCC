@@ -31,10 +31,13 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-50 p-6 md:p-10 border-8 border-indigo-600 font-sans text-slate-900">
       <header className="flex flex-col md:flex-row justify-between items-start mb-8 pb-8 border-b-2 border-slate-200 gap-4">
-        <div className="max-w-2xl">
-          <p className="text-indigo-600 font-black text-xs tracking-widest uppercase mb-1">Modelo Aula del Futuro Cantabria</p>
-          <h1 className="text-3xl md:text-5xl font-extrabold leading-tight tracking-tighter text-slate-900">Memoria Proyectos eTwinning</h1>
-          <p className="text-slate-500 font-medium italic mt-1">Estrategia de Transformación Digital y Competencia STEAM (2024-2026)</p>
+        <div className="flex items-center gap-4">
+          <img src="/src/assets/logosscc.png" alt="Logo Sagrados Corazones" className="w-16 h-16 object-contain hidden md:block" />
+          <div className="max-w-2xl">
+            <p className="text-indigo-600 font-black text-xs tracking-widest uppercase mb-1">Modelo Aula del Futuro Cantabria</p>
+            <h1 className="text-3xl md:text-5xl font-extrabold leading-tight tracking-tighter text-slate-900">Memoria Proyectos eTwinning</h1>
+            <p className="text-slate-500 font-medium italic mt-1">Estrategia de Transformación Digital y Competencia STEAM (2024-2026)</p>
+          </div>
         </div>
         <div className="flex gap-4">
           <div className="flex flex-col items-center justify-center w-20 h-20 md:w-24 md:h-24 bg-white border-2 border-indigo-600 rounded-2xl shadow-sm">
